@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dawatnama//Celebrations//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:walima1.ics-20270104T133000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20270104T133000Z
+SUMMARY:Walima Reception | Ali Yasha Pathan & Hiba Sheikh
+LOCATION:Mount Burg Township\, Bypass Road\, Indore
+DESCRIPTION: https://www.google.com/maps/search/?api=1&query=Mount%20Bur
+ g%20Township%2C%20Bypass%20Road%2C%20Indore
+END:VEVENT
+END:VCALENDAR

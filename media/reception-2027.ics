@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dawatnama//Celebrations//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reception1.ics-20270107T133000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20270107T133000Z
+SUMMARY:Wedding Reception | Ali Yasha Pathan & Hiba Sheikh
+LOCATION:TCL Hotel (The Chandra Leela)\, Nipania\, Bypass Road\, Indore
+DESCRIPTION:Pure vegetarian dinner https://www.google.com/maps/search/?a
+ pi=1&query=The%20Chandra%20Leela%20Hotel%2C%20Nipania%2C%20Indore
+END:VEVENT
+END:VCALENDAR

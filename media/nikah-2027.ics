@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dawatnama//Celebrations//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nikah1.ics-20261231T093000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20261231T093000Z
+SUMMARY:Mehfil-e-Milad | Rafid & Insha
+LOCATION:Sindhu Mahal\, Inside Pratapgarh Puliya\, Mandsaur
+DESCRIPTION: https://maps.app.goo.gl/kHe2zDkEiseQsuZ98
+END:VEVENT
+BEGIN:VEVENT
+UID:nikah2.ics-20261231T133000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20261231T133000Z
+SUMMARY:Rasm-e-Phool | Rafid & Insha
+LOCATION:Sindhu Mahal\, Inside Pratapgarh Puliya\, Mandsaur
+DESCRIPTION: https://maps.app.goo.gl/kHe2zDkEiseQsuZ98
+END:VEVENT
+BEGIN:VEVENT
+UID:nikah3.ics-20270101T033000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20270101T033000Z
+SUMMARY:Baarat Departure | Rafid & Insha
+LOCATION:Sindhu Mahal\, Inside Pratapgarh Puliya\, Mandsaur
+DESCRIPTION:The baarat leaves Mandsaur for Indore. 
+ https://maps.app.goo.gl/kHe2zDkEiseQsuZ98
+END:VEVENT
+BEGIN:VEVENT
+UID:nikah4.ics-20270101T103000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20270101T103000Z
+SUMMARY:Nikah Ceremony | Rafid & Insha
+LOCATION:Mount Ervana Garden\, Indore
+DESCRIPTION: https://www.google.com/maps/search/?api=1&query=Mount%20Erv
+ ana%20Garden%2C%20Indore&query_place_id=ChIJPTifXQD7YjkRIvxiZvKfugc
+END:VEVENT
+BEGIN:VEVENT
+UID:nikah5.ics-20270102T053000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20270102T053000Z
+SUMMARY:Walima | Rafid & Insha
+LOCATION:Old Kanchan Restaurant\, Sondhani Choraha\, opposite Panchmukhi
+  Balaji Mandir\, Mandsaur
+DESCRIPTION:Lunch follows the ceremony. https://www.google.com/maps/sear
+ ch/?api=1&query=Old%20Kanchan%20Restaurant%2C%20Sondhani%20Choraha%2C%20
+ opposite%20Panchmukhi%20Balaji%20Mandir%2C%20Mandsaur
+END:VEVENT
+BEGIN:VEVENT
+UID:nikah6.ics-20270102T123000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20270102T123000Z
+SUMMARY:Sufi Night | Rafid & Insha
+LOCATION:Sindhu Mahal\, Inside Pratapgarh Puliya\, Mandsaur
+DESCRIPTION:Dinner follows the performance. 
+ https://maps.app.goo.gl/kHe2zDkEiseQsuZ98
+END:VEVENT
+BEGIN:VEVENT
+UID:nikah7.ics-20270103T073000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20270103T073000Z
+SUMMARY:Wedding Carnival | Rafid & Insha
+LOCATION:Nakshatra Garden\, Opposite D-Mart\, Collector Office Road\, 
+ Mandsaur
+DESCRIPTION: https://maps.app.goo.gl/L8TESYTQTiVrkj358
+END:VEVENT
+BEGIN:VEVENT
+UID:nikah8.ics-20270103T123000Z@dastak-family.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20270103T123000Z
+SUMMARY:Grand Reception | Rafid & Insha
+LOCATION:Nakshatra Garden\, Opposite D-Mart\, Collector Office Road\, 
+ Mandsaur
+DESCRIPTION: https://maps.app.goo.gl/L8TESYTQTiVrkj358
+END:VEVENT
+END:VCALENDAR
